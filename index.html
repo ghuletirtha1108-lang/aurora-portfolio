@@ -5,10 +5,15 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Aurora | Creative Portfolio</title>
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-<canvas id="particles"></canvas>
+  <div id="scroll-progress"></div>
+  <div id="cursor-glow"></div>
+
+    <canvas id="particles"></canvas>
+    <div id="three-container"></div>
+
     <header>
         <h2 class="logo">AURORA<span>.</span></h2>
 
@@ -36,7 +41,65 @@
             EXPLORE MY WORLD ↗
         </a>
     </main>
+    <section id="about">
+    <p class="section-tag">GET TO KNOW ME</p>
 
-    <script src="script.js"></script>
+    <h2>About <span>Me.</span></h2>
+
+    <p class="about-text">
+        I'm Aurora, a creative mind passionate about
+        design, technology and exploring new ideas.
+        I love turning imagination into visual experiences.
+    </p>
+</section>
+<section id="work">
+    <p class="section-tag">MY CREATIVE SPACE</p>
+
+    <h2>Selected <span>Works.</span></h2>
+
+    <p class="work-intro">
+        A collection of ideas, experiments and creative projects.
+    </p>
+
+    <div class="work-grid">
+        <div class="work-card">
+            <span>01</span>
+            <h3>Visual Design</h3>
+            <p>Exploring colours, shapes and compositions.</p>
+        </div>
+
+        <div class="work-card">
+            <span>02</span>
+            <h3>UI / UX Design</h3>
+            <p>Creating meaningful digital experiences.</p>
+        </div>
+
+        <div class="work-card">
+            <span>03</span>
+            <h3>Creative Experiments</h3>
+            <p>Turning imagination into visual ideas.</p>
+        </div>
+    </div>
+</section>
+<section id="contact">
+    <p class="section-tag">LET'S CONNECT</p>
+
+    <h2>Have an idea?</h2>
+
+    <p class="contact-text">
+        Let's connect and create something amazing.
+    </p>
+
+    <a href="mailto:your-email@example.com" class="contact-btn">
+        SAY HELLO ↗
+    </a>
+</section>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <footer>
+    <p>© 2026 AURORA. MADE WITH CREATIVITY.</p>
+    <a href="#home">BACK TO TOP ↑</a>
+</footer>
+<script src="script.js"></script>
 </body>
 </html>
